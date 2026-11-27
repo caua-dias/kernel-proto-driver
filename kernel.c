@@ -2,6 +2,14 @@
 	UNImariX 0.2 - Kernel mínimo com "protodriver" de vídeo
 	
 	Ver no arquivo COMANDOS.txt as instruções para compilação e execução
+
+	Alunos da implementação da P2 - Trabalho Prático
+	---> Arthur Martins Jorge - 1987700
+	---> Cauã Souza Dias - 1988941
+	---> Gabriel de Castro Domingos - 1990518
+	---> Lucas Belia Canguçu Strambaioli - 1996497
+	---> Lucas henrique pereira rocha - 1996594
+	---> Thiago Ferreira ribeiro - 2017596
 */
 
 #include "stdbool.h"
